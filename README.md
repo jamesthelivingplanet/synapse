@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo.svg" width="120" alt="Synapse logo"></p>
+
 # Synapse
 
 **One key. Your voice, your screen or whatever you copied, straight into an agent's inbox. Written in Blood.**

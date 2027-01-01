@@ -4,7 +4,7 @@
 
 **One key. Your voice, your screen or whatever you copied, straight into an agent's inbox. Written in Blood.**
 
-`Blood 0.0.26` · `pre-alpha` · `Omarchy` · `Hyprland`
+`Blood 0.0.30` · `pre-alpha` · `Omarchy` · `Hyprland`
 
 Press the key and start talking. While you talk, drag over the part of the screen you mean, or hit Ctrl+V to send whatever's on your clipboard. Press Enter, or just go quiet for ten seconds. Your agent now has the words and the picture, and you never left what you were doing.
 
@@ -14,7 +14,7 @@ Synapse is the sending end. [Vein](https://github.com/jamesthelivingplanet/vein)
 
 One small native binary does the lot: starts the recording, drives the screen picker, watches the keys, speaks HTTPS and never drops a message. Blood makes every function say what it may touch, refuses to compile a child process you forgot to clean up, and lets the tests swap the network for a stub in one line.
 
-Fair warning: Blood is pre-alpha and its TLS hasn't been audited. Synapse pins Blood 0.0.26 and is meant for a private network, not the open internet.
+Fair warning: Blood is pre-alpha and its TLS hasn't been audited. Synapse pins Blood 0.0.30 and is meant for a private network, not the open internet.
 
 ## Use it
 
@@ -57,7 +57,7 @@ If Vein is down, the message waits in `~/.local/share/synapse/outbox/`, and the 
 
 ## Set it up
 
-You need a running [Vein](https://github.com/jamesthelivingplanet/vein), and Omarchy with [Voxtype](https://voxtype.io), slurp, grim and wl-clipboard. To build it: Blood 0.0.26 and Clang.
+You need a running [Vein](https://github.com/jamesthelivingplanet/vein), and Omarchy with [Voxtype](https://voxtype.io), slurp, grim and wl-clipboard. To build it: Blood 0.0.30 and Clang.
 
 ```sh
 tests/run

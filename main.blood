@@ -75,7 +75,7 @@ priv fn cmd_paste() -> u8 needs { std.sys.Env, std.sys.Fs, std.sys.Clock, std.sy
 ///   `url_problem` refuses plain http to any other host before a request is made, so the token
 ///   never leaves in clear text.
 pub fn main() -> u8 {
-    provide { std.sys.Host, http.DnsLookup, http.ClientFetch(http.ClientFetchConfig { allow_http: true, allow_private_ips: true }) } {
+    provide { std.sys.Host, http.DnsLookup, tls.Unaudited, http.ClientFetch(http.ClientFetchConfig { allow_http: true, allow_private_ips: true }) } {
         let cmd = parse_args(std.os.args()) ?? {
             std.sys.Stdio.eprintln(USAGE)
             return EXIT_REJECTED
